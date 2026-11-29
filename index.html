@@ -11,6 +11,22 @@
 
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+<!-- GOOGLE ANALYTICS 4 -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MMW9293QSH"></script>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+
+gtag('config', 'G-MMW9293QSH');
+</script>
+
 <style>
 
 :root {
@@ -501,7 +517,8 @@ allowfullscreen>
 
 <a
 href="https://calendly.com/naturopathpain/rockstar-group-psr"
-class="button main-button"
+class="button main-button reserve-button"
+data-button-location="hero"
 target="_blank"
 rel="noopener noreferrer"
 >
@@ -559,7 +576,7 @@ through the
 
 <img
 src="certificate.jpg"
-alt="American Hypnosis Association certificate awarded to Harold M. Paintsil for completing the Certified Specialist in Past-Life Regression Therapy program."
+alt="American Hypnosis Association Past-Life Regression Therapy Certification awarded to Harold M. Paintsil."
 class="certification-image"
 loading="lazy"
 >
@@ -1053,7 +1070,8 @@ ONE COMPLETE FOUR-HOUR GROUP EXPERIENCE
 
 <a
 href="https://calendly.com/naturopathpain/rockstar-group-psr"
-class="button"
+class="button reserve-button"
+data-button-location="value_stack"
 target="_blank"
 rel="noopener noreferrer"
 >
@@ -1138,7 +1156,8 @@ Reflection & Integration
 
 <a
 href="https://calendly.com/naturopathpain/rockstar-group-psr"
-class="button"
+class="button reserve-button"
+data-button-location="final_offer"
 target="_blank"
 rel="noopener noreferrer"
 >
@@ -1280,11 +1299,11 @@ When does the event take place?
 </summary>
 
 <p>
-The date, time zone,
-access link,
-and participation requirements
-will be provided through
-the Calendly reservation process.
+The first event is scheduled for December 19, 2026.
+
+The exact time, time zone,
+access link, and participation requirements
+will be provided through Calendly.
 </p>
 
 </details>
@@ -1321,10 +1340,46 @@ All rights reserved.
 </footer>
 
 
+<!-- JAVASCRIPT -->
+
 <script>
+
+// AUTOMATIC COPYRIGHT YEAR
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
+
+
+// GOOGLE ANALYTICS RESERVATION TRACKING
+
+document.querySelectorAll(".reserve-button").forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        const buttonLocation = button.dataset.buttonLocation || "unknown";
+
+        // Tracks clicks on the Calendly reservation buttons.
+        // Does NOT indicate a completed booking or purchase.
+
+        if (typeof gtag === "function") {
+
+            gtag("event", "reserve_spot_click", {
+
+                event_category: "booking_intent",
+
+                event_label: "Rockstar Past-Life Regression",
+
+                button_location: buttonLocation,
+
+                event_date: "2026-12-19"
+
+            });
+
+        }
+
+    });
+
+});
 
 </script>
 
