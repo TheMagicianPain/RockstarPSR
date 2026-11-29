@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Rockstar Past-Life Regression | Harold The Magi</title>
 
-<meta name="description" content="A four-hour live group experience exploring past-life imagery, releasing old patterns, and becoming your Rockstar self.">
+<meta name="description" content="A four-hour live group experience exploring past-life imagery, releasing old patterns, and envisioning your Rockstar identity.">
 
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
@@ -32,11 +33,13 @@ html {
 
 body {
     margin: 0;
-    background: radial-gradient(
-        ellipse at 50% 0%,
-        #15383c 0%,
-        transparent 35%
-    ), var(--bg);
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            #15383c 0%,
+            transparent 35%
+        ),
+        var(--bg);
     color: var(--text);
     font-family: 'DM Sans', sans-serif;
     line-height: 1.7;
@@ -230,6 +233,73 @@ section {
     margin: 5px 0;
 }
 
+/* CERTIFICATION */
+
+.certification-section {
+    background: linear-gradient(
+        180deg,
+        #0b1519,
+        #101e22
+    );
+}
+
+.certification-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.certification-text h2 {
+    margin-top: 15px;
+}
+
+.certification-text p {
+    color: var(--muted);
+}
+
+.certification-text strong {
+    color: var(--text);
+}
+
+.certification-badge {
+    display: inline-block;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 8px 16px;
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.certification-image-wrapper {
+    background: linear-gradient(
+        145deg,
+        #152628,
+        #0c1319
+    );
+    border: 1px solid #58756e;
+    padding: 14px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.5);
+}
+
+.certification-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+}
+
+.certification-caption {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* VALUE STACK */
+
 .value-stack {
     max-width: 800px;
     margin: 40px auto;
@@ -347,12 +417,18 @@ footer {
     }
 
     .grid,
-    .split {
+    .split,
+    .certification-grid {
         grid-template-columns: 1fr;
     }
 
-    .split {
+    .split,
+    .certification-grid {
         gap: 30px;
+    }
+
+    .certification-image-wrapper {
+        padding: 10px;
     }
 
     .value-stack {
@@ -439,6 +515,61 @@ Four Hours • Live Online • $333 Per Person • Limited Spaces
 <p class="teal">
 Explore the Past ✦ Release Old Patterns ✦ Envision Your Future
 </p>
+
+</div>
+
+</section>
+
+
+<!-- AHA CERTIFICATION -->
+
+<section class="certification-section">
+
+<div class="container certification-grid">
+
+<div class="certification-text">
+
+<p class="eyebrow">
+Meet Your Guide
+</p>
+
+<div class="certification-badge">
+✦ AHA CERTIFIED SPECIALIST
+</div>
+
+<h2>
+Explore With a<br>
+<span class="gold">
+Certified Past-Life Regression Specialist.
+</span>
+</h2>
+
+<p>
+Your experience is facilitated by
+<strong>Harold M. Paintsil — Harold The Magi</strong>,
+a Certified Specialist in Past-Life Regression Therapy
+through the
+<strong>American Hypnosis Association (AHA).</strong>
+</p>
+
+</div>
+
+
+<div class="certification-image-wrapper">
+
+<img
+src="certificate.jpg"
+alt="American Hypnosis Association certificate awarded to Harold M. Paintsil for completing the Certified Specialist in Past-Life Regression Therapy program."
+class="certification-image"
+loading="lazy"
+>
+
+<div class="certification-caption">
+American Hypnosis Association<br>
+Certified Specialist in Past-Life Regression Therapy
+</div>
+
+</div>
 
 </div>
 
